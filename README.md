@@ -4,7 +4,7 @@
 To detect and quantify deforestation within a catchment area using multispectral satellite imagery, providing the "Forensic Evidence" for increased flood risk.
 
 ### 🛰️ The Evidence
-![NDVI Change Detection](destr_evi.png)
+![NDVI Change Detection](data/reports/figures/destr_evi.png)
 
 ### 🛠️ Tech Stack
 *   **Engine:** Python 3.11 (Conda Environment)
